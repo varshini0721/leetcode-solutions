@@ -2,7 +2,7 @@
 # LeetCode Progress
 
 | Date | Problem | Topic | Difficulty | Status |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | 07-12-2026 | Two Sum | Arrays | Easy | Completed |
 | 07-12-2026 | Reverse String | Strings | Easy | Completed |
 | 07-12-2026 | Valid Anagram | Strings | Easy | Completed |
